@@ -14,14 +14,15 @@ chuan-yun组织实现的php扩展[Molten](https://github.com/chuan-yun/Molten)�
 
 cd example && sh run.sh:
 
-![image](https://user-images.githubusercontent.com/9278779/28856050-4d8da844-7773-11e7-99bc-f13fed6df61f.png)
+![image](https://user-images.githubusercontent.com/9278779/28860441-42ae32c4-778f-11e7-97f7-ef9466112e37.png)
+
 
 上图中的系统是zipkin server链路内容，也就是说我们部署完molten，配置好zipkin server 就能够搭建一个简单的全链路追踪系统，方便易用。
 上述示例太小？咱们展示一个复杂的链路追踪。
 
 Cd example && sh complex.sh：
 
-![image](https://user-images.githubusercontent.com/9278779/28856055-58eb72ac-7773-11e7-82d1-46b58e389109.png)
+![image](https://user-images.githubusercontent.com/9278779/28860504-8535f758-778f-11e7-8814-d6dec1bd0689.png)
  
 示例中启动了3个server，t1_server和t2_server都去请求base_server 这些http 请求构建成了一个完整的链路信息，构建了一个php全链路系统就是这么就简单！！
 
