@@ -66,7 +66,7 @@ Molten在phptrace数据分析的基础上进行大量的开发， 本身性能�
 ## 加入我们
 
 微信群：
-![image](https://user-images.githubusercontent.com/9278779/28859993-2a076e68-778d-11e7-9a3f-ca0ca82dfcff.png)
+![image](https://user-images.githubusercontent.com/9278779/31538718-063b22a6-b039-11e7-81d1-0b3e3dd0d6de.png)
 
 ## 项目文档
 
