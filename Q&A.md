@@ -18,3 +18,6 @@
 
 - Q: 如何调试molten？
 - A: 编译的时候添加： make CFLAGS="-DMOLTEN_DEBUG"， 开启debug模式，输出调试信息。
+
+- Q：在进行调试过程中，为什么按照示例中cli没有生成trace 日志。
+- A：引起这个问题的原因很多， 首先添加molten进行调试，查看生成日志的流程； 其次，如果一台机器上同时存在php-fpm 和molten， 在cli模式下运行就会导致molten在采样上配置同php-fpm一致（共享内存的原因）。
